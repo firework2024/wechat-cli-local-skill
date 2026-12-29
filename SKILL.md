@@ -7,6 +7,12 @@ description: 使用已配置的本地 WeChat CLI 查询微信联系人、私聊�
 
 复用用户已配置、已授权的本地 WeChat CLI。用户询问近期私聊、群通知、邀请入群或群成员活跃度时，先确定时间范围和会话。常规查询和统计在本地完成。
 
+## CLI 来源与署名
+
+本技能依赖开源 WeChat CLI。原始发布提交署名为 **canghe**，当前公开仓库为 `huohuoer/wechat-cli`，采用 Apache License 2.0。[CLI 仓库](https://github.com/huohuoer/wechat-cli) · [初始提交](https://github.com/huohuoer/wechat-cli/commit/e64006bafe3f858a5593ec58783cf478f9df3481) · [许可证](https://github.com/huohuoer/wechat-cli/blob/main/LICENSE)
+
+CLI 的项目文档也致谢了 **ylytdeng** 的 `wechat-decrypt` 项目，确认了底层数据解析工作的来源。
+
 ## 使用方式
 
 将整个 `wechat-cli-local` 目录放进技能目录，保留 `agents/`、`references/` 和 `scripts/`。技能复用现有 CLI 配置。CLI 项目根目录包含 `entry.py`、`wechat_cli/` 和已安装 CLI 依赖的 `.venv/`。虚拟环境解释器在 Windows 上是 `.venv/Scripts/python.exe`，在 Linux 和 macOS 上是 `.venv/bin/python`。
