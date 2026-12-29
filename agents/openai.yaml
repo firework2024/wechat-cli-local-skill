@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地微信查询与统计"
+  short_description: "查询本机微信私聊与群聊，处理改名、检索漏召回、成员活跃及入群统计"
+  default_prompt: "使用 $wechat-cli-local 查询我的本地微信记录，核对时间范围和联系人，并给出有依据的结果。"
